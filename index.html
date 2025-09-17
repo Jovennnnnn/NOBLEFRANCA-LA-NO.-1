@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WEBFOLIO | Joven Noblefranca</title>
+ 
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                <span class="brand-text">WEB</span><span class="brand-accent">FOLIO</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+<section id="home" class="hero-section d-flex align-items-center">
+    <div class="hero-bg-animation"></div>
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+
+            <div class="col-lg-6" data-aos="fade-right" data-aos-duration="1000">
+                <div class="hero-content">
+                    <h1 class="hero-title mb-3">
+                        Hi, I'm <span class="text-gradient">Joven Noblefranca</span>
+                    </h1>
+                    <h3 class="hero-subtitle mb-4">Bachelor of Science in Information Technology Student</h3>
+                    <p class="hero-description mb-4">
+                        Passionate IT student focused on building skills in programming and web development. 
+                        Driven by curiosity, adaptability, and collaboration to grow academically and personally.
+                    </p>
+                    <div class="hero-buttons mb-4">
+                        <a href="#projects" class="btn btn-primary btn-lg me-3">
+                            <i class="bi bi-eye me-2"></i>View My Work
+                        </a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg">
+                            <i class="bi bi-chat-dots me-2"></i>Let's Talk
+                        </a>
+                    </div>
+
+                    <div class="hero-stats">
+                        <div class="row text-center">
+                            <div class="col-4">
+                                <div class="stat-number">100%</div>
+                                <div class="stat-label">Hard Work</div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-number">24/7</div>
+                                <div class="stat-label">Curiosity</div>
+                            </div>
+                            <div class="col-4">
+                                <div class="stat-number">∞</div>
+                                <div class="stat-label">Growth Mindset</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 text-center" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="hero-image-container">
+                    <div class="hero-image-bg"></div>
+                    <div class="hero-slideshow">
+
+                        <div class="slide active">
+                            <img src="images/image1.jpg" alt="Joven Noblefranca - Photo 1" class="hero-image">
+                        </div>
+                        <div class="slide">
+                            <img src="images/image2.jpg" alt="Joven Noblefranca - Photo 2" class="hero-image">
+                        </div>
+                        <div class="slide">
+                            <img src="images/image3.jpg" alt="Joven Noblefranca - Photo 3" class="hero-image">
+                        </div>
+                        <div class="slide">
+                            <img src="images/image4.jpg" alt="Joven Noblefranca - Photo 4" class="hero-image">
+                        </div>
+                        <div class="slide">
+                            <img src="images/image5.jpg" alt="Joven Noblefranca - Photo 5" class="hero-image">
+                        </div>
+
+                        <div class="slideshow-nav">
+                            <button class="slide-btn prev-btn" onclick="changeSlide(-1)">
+                                <i class="bi bi-chevron-left"></i>
+                            </button>
+                            <button class="slide-btn next-btn" onclick="changeSlide(1)">
+                                <i class="bi bi-chevron-right"></i>
+                            </button>
+                        </div>
+
+                        <div class="slide-indicators">
+                            <span class="indicator active" onclick="currentSlide(1)"></span>
+                            <span class="indicator" onclick="currentSlide(2)"></span>
+                            <span class="indicator" onclick="currentSlide(3)"></span>
+                            <span class="indicator" onclick="currentSlide(4)"></span>
+                            <span class="indicator" onclick="currentSlide(5)"></span>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-elements">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="scroll-indicator">
+        <a href="#about" class="scroll-down">
+            <i class="bi bi-chevron-down"></i>
+        </a>
+    </div>
+</section>
+
+<section id="about" class="section-padding">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Get to know me better</p>
+            </div>
+        </div>
+
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="1000">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 class="mb-4">Hello! I'm Joven Noblefranca</h3>
+                        <p class="mb-4 text-justify">
+                            I’m a 3rd-year BS Information Technology student at Batangas State University who’s passionate about learning and exploring technology. I enjoy working on web and software development, and I always aim to write clean code and create useful projects that can help others.
+                        </p>
+                        <p class="mb-4 text-justify">
+                            Outside school, I like playing online games, especially Mobile Legends, since it helps me relax and improve my teamwork skills. I also spend my free time watching K-dramas, sci-fi, and fantasy movies. And of course, I love eating, especially street foods, which makes my free time even more enjoyable.
+                        </p>
+                        <p class="mb-4 text-justify">
+                            I also come from a big and happy family—we are ten siblings in total, and I’m the eighth child. Even though our family is large, it’s always been filled with joy because there’s always someone to talk to, share moments with, and rely on. Growing up in a big family has taught me the value of sharing, patience, and appreciating even the simplest things in life.
+                        </p>
+
+                        <div class="highlight-item">
+                            <i class="bi bi-chat-quote text-primary"></i>
+                            <span>"Strive not to be a success, but rather to be of value."</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="bi bi-lightbulb text-primary"></i>
+                            <span>"Great things never come from comfort zones."</span>
+                        </div>
+                        <div class="highlight-item">
+                            <i class="bi bi-heart text-primary"></i>
+                            <span>"Do what you love, and you’ll never work a day in your life."</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="about-info-cards">
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="bi bi-person"></i>
+                        </div>
+                        <div class="info-content">
+                            <h5>Personal Info</h5>
+                            <ul class="mb-4 text-justify">
+                                <li><strong>Name:</strong> Joven Noblefranca</li>
+                                <li><strong>Age:</strong> 21 years old</li>
+                                <li><strong>Birthday:</strong> July 23, 2004</li>
+                                <li><strong>Status:</strong> Single</li>
+                                <li><strong>Citizenship:</strong> Filipino</li>
+                                <li><strong>Height:</strong> 5’8</li>
+                                <li><strong>Weight:</strong> 46 kg</li>
+                                <li><strong>Address:</strong> Halang Lipa City, Batangas</li>
+                                <li><strong>Languages:</strong> English, Filipino</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="bi bi-mortarboard"></i>
+                        </div>
+                        <div class="info-content">
+                            <h5>Education</h5>
+                            <ul class="mb-4 text-justify">
+                                <li><strong>Degree:</strong> BS Information Technology</li>
+                                <li><strong>Year:</strong> 3rd Year College</li>
+                                <li><strong>University:</strong> Batangas State University</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="skills" class="section-padding bg-light">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12 text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">My Skills</h2>
+                <p class="section-subtitle">Technologies and tools I work with</p>
+            </div>
+        </div>
+
+        <div class="row mb-5">
+            <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="1000">
+                <div class="skills-card">
+                    <h4 class="mb-4">
+                        <i class="bi bi-code-slash text-primary me-2"></i>
+                        Technical Skills
+                    </h4>
+
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">HTML/CSS</span>
+                            <span class="skill-percentage ms-auto">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="90%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percentage ms-auto">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Bootstrap</span>
+                            <span class="skill-percentage ms-auto">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="80%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">PHP</span>
+                            <span class="skill-percentage ms-auto">70%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="70%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">MySQL</span>
+                            <span class="skill-percentage ms-auto">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">C++</span>
+                            <span class="skill-percentage ms-auto">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-6 mb-4" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="200">
+                <div class="skills-card">
+                    <h4 class="mb-4">
+                        <i class="bi bi-tools text-primary me-2"></i>
+                        Tools & Technologies
+                    </h4>
+                    <div class="tools-grid">
+                        <div class="tool-item">
+                            <div class="tool-icon">
+                                <i class="bi bi-code-slash"></i>
+                            </div>
+                            <h6>VS Code</h6>
+                            <p>Primary IDE</p>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-icon">
+                                <i class="bi bi-git"></i>
+                            </div>
+                            <h6>Git/GitHub</h6>
+                            <p>Version Control</p>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-icon">
+                                <i class="bi bi-laptop"></i>
+                            </div>
+                            <h6>Eclipse</h6>
+                            <p>Java Development</p>
+                        </div>
+                        <div class="tool-item">
+                            <div class="tool-icon">
+                                <i class="bi bi-database"></i>
+                            </div>
+                            <h6>phpMyAdmin</h6>
+                            <p>Database Management</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-lg-12" data-aos="fade-up" data-aos-duration="1000">
+                <div class="soft-skills-section">
+                    <h4 class="text-center mb-4">
+                        <i class="bi bi-lightbulb text-primary me-2"></i>
+                        Soft Skills & Qualities
+                    </h4>
+                    <div class="soft-skills-grid">
+                        <div class="soft-skill-item">
+                            <i class="bi bi-puzzle"></i>
+                            <span>Problem Solving</span>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="bi bi-people"></i>
+                            <span>Team Collaboration</span>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="bi bi-clock"></i>
+                            <span>Time Management</span>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="bi bi-chat-dots"></i>
+                            <span>Communication</span>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="bi bi-arrow-up-circle"></i>
+                            <span>Adaptability</span>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="bi bi-eye"></i>
+                            <span>Attention to Detail</span>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="bi bi-brush"></i>
+                            <span>Creativity</span>
+                        </div>
+                        <div class="soft-skill-item">
+                            <i class="bi bi-star"></i>
+                            <span>Leadership</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="section-padding">
+    <div class="container">
+
+        <div class="row">
+            <div class="col-lg-12 text-center mb-5" data-aos="fade-up">
+                <h2 class="section-title">My Projects</h2>
+                <p class="section-subtitle">Some of my recent work and achievements</p>
+            </div>
+        </div>
+
+        <div class="row">
+
+            <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="1000">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/image6.png" alt="E-commerce Website">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo">
+                                    <i class="bi bi-eye"></i>
+                                </a>
+                                <a href="#" class="project-link" title="GitHub">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Web System</div>
+                        <h5 class="project-title">I-HUB Online Learning Module System</h5>
+                        <p class="mb-4 text-justify">
+                            A platform where IT modules are uploaded and organized for easy browsing and access. Users can explore available modules for learning, as well as upload and share their own resources to support collaborative knowledge sharing.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/image7.png" alt="Task Management App">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#" class="project-link" title="Live Demo">
+                                    <i class="bi bi-eye"></i>
+                                </a>
+                                <a href="#" class="project-link" title="GitHub">
+                                    <i class="bi bi-github"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-category">Web System</div>
+                        <h5 class="project-title">Lost & Found Management System</h5>
+                        <p class="mb-4 text-justify">
+                            A web-based system designed for reporting lost and found items within the campus. Users can report missing belongings, submit found items, and process claims securely, making it easier to connect lost items with their rightful owners.
+                        </p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+    <section id="contact" class="section-padding bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-12 text-center mb-5" data-aos="fade-up">
+                    <h2 class="section-title">Get In Touch</h2>
+                    <p class="section-subtitle">Let's discuss your next project or internship opportunity</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto mb-5" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="contact-form-container">
+                        <form id="contactForm" class="contact-form">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <div class="form-group">
+                                        <label for="name" class="form-label">Full Name</label>
+                                        <input type="text" class="form-control" id="name" required>
+                                        <i class="bi bi-person form-icon"></i>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="form-group">
+                                        <label for="email" class="form-label">Email Address</label>
+                                        <input type="email" class="form-control" id="email" required>
+                                        <i class="bi bi-envelope form-icon"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="form-group">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="subject" required>
+                                    <i class="bi bi-chat-text form-icon"></i>
+                                </div>
+                            </div>
+                            <div class="mb-4">
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                    <i class="bi bi-chat-dots form-icon"></i>
+                                </div>
+                            </div>
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary btn-lg">
+                                    <i class="bi bi-send me-2"></i>Send Message
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-duration="1000">
+                    <div class="contact-info-card">
+                        <div class="contact-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h5>Location</h5>
+                            <p>Brgy. Halang, Lipa City<br>Batangas, Philippines 4217</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">
+                    <div class="contact-info-card">
+                        <div class="contact-icon">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h5>Email</h5>
+                            <p>jovenoblefranca23@gmail.cpm</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400">
+                    <div class="contact-info-card">
+                        <div class="contact-icon">
+                            <i class="bi bi-phone"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h5>Phone</h5>
+                            <p>+63 905 727 7096</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+ 
+            <div class="row mt-4">
+                <div class="col-lg-12 text-center" data-aos="fade-up" data-aos-duration="1000">
+                    <h5 class="mb-3">Connect with me on social media</h5>
+                    <div class="social-links-contact">
+                        <a href="https://github.com/Jovennnnnn" class="social-link-contact" title="GitHub" target="_blank">
+                        <i class="bi bi-github"></i>
+                        </a>
+                        <a href="https://www.facebook.com/joven.noblefranca" class="social-link-contact" title="Facebook" target="_blank">
+                        <i class="bi bi-facebook"></i>
+                        </a>
+                        <a href="https://www.instagram.com/jovenblfrnc/" class="social-link-contact" title="Instagram" target="_blank">
+                        <i class="bi bi-instagram"></i>
+                        </a>
+                        <a href="https://mail.google.com/mail/u/0/#inbox?compose=new" class="social-link-contact" title="Email" target="_blank">
+                        <i class="bi bi-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <footer class="footer-section">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 text-center">
+          <p>&copy; 2025 WEBFOLIO | Joven Noblefranca. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+    <button id="backToTop" class="back-to-top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
